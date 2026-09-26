@@ -1,6 +1,8 @@
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 issues = [
     {"title": "[Mobile] Initialize React Native Layouts", "body": "Set up the foundational folder structure including components, screens, navigation, and state. Ensure directories are well organized following Expo best practices. Add absolute path mapping.", "labels": ["mobile", "setup"]},
     {"title": "[Mobile] Configure ESLint and Prettier", "body": "Add ESLint and Prettier configs tailored for React Native and Expo. Ensure pre-commit hooks via Husky check code quality before pushing. Resolve formatting conflicts.", "labels": ["mobile", "tech-debt"]},
